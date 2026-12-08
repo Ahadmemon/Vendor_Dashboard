@@ -1,0 +1,51 @@
+Running `(cd /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/; ANDROID_HOME=/Users/abdulahadmemon/Library/Android/sdk TMPDIR=/var/folders/72/g82074m9105b63md0w7g7v0m0000gn/T/ PATH=/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/usr/local/share/dotnet:~/.dotnet/tools:/opt/homebrew/bin:/Users/abdulahadmemon/.antigravity-ide/antigravity-ide/bin:/Users/abdulahadmemon/.gem/ruby/3.4.0/bin:/opt/homebrew/opt/ruby/bin:/opt/homebrew/opt/python@3.13/libexec/bin:/Users/abdulahadmemon/Library/Python/3.9/bin:/opt/homebrew/opt/mongodb-community@8.0/bin:/usr/local/mysql/bin:/usr/local/opt/homebrew/etc/openssl@3/bin:/Users/abdulahadmemon/.nvm/versions/node/v22.18.0/bin:/opt/homebrew/opt/openjdk@17/bin:/usr/local/opt/gradle/bin:/Users/abdulahadmemon/Desktop/FlutterDev/sdk/flutter/bin:/Users/abdulahadmemon/.pub-cache/bin:/Users/abdulahadmemon/.lmstudio/bin:/Applications/Android Studio.app/Contents/plugins/android/resources/android-cli/bin:/Users/abdulahadmemon/Library/Android/sdk/platform-tools HOME=/Users/abdulahadmemon /Users/abdulahadmemon/Desktop/FlutterDev/sdk/flutter/bin/cache/dart-sdk/bin/dart --packages=/Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/package_config.json /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/objective_c/7ad245dadc/hook.dill --config=/Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/objective_c/7ad245dadc/input.json )`.
+INFO: 2026-12-08 10:14:41.389909: Using compiler /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang from BuildInput.cCompiler.cc.
+
+INFO: 2026-12-08 10:14:41.393242: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/include/dart_api_dl.c -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-12-08 10:14:41.394041: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/objective_c.c -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o
+
+INFO: 2026-12-08 10:14:41.394182: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/input_stream_adapter.m -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-12-08 10:14:41.394282: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/objective_c.m -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o
+
+INFO: 2026-12-08 10:14:41.394374: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/observer.m -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o
+
+INFO: 2026-12-08 10:14:41.394490: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/ns_number.m -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o
+
+INFO: 2026-12-08 10:14:41.394573: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/protocol.m -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o
+
+INFO: 2026-12-08 10:14:41.394664: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 -x objective-c -fobjc-arc -c /Users/abdulahadmemon/.pub-cache/hosted/pub.dev/objective_c-9.5.0/src/objective_c_bindings_generated.m -fpic -gline-tables-only -I src -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-12-08 10:14:41.582905: 
+INFO: 2026-12-08 10:14:41.582914: 
+INFO: 2026-12-08 10:14:41.582922: Generated /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o
+
+o
+
+dl.c.o
+
+INFO: 2026-12-08 10:14:41.585: 
+INFO: 2026-12-08 10:14:41.585024: 
+INFO: 2026-12-08 10:14:41.585034: Generated /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o
+
+INFO: 2026-12-08 10:14:41.826462: 
+INFO: 2026-12-08 10:14:41.826501: 
+INFO: 2026-12-08 10:14:41.826517: Generated /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o
+
+INFO: 2026-12-08 10:14:41.839777: 
+INFO: 2026-12-08 10:14:41.839786: 
+INFO: 2026-12-08 10:14:41.839793: Generated /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o
+
+ter.m.o
+
+INFO: 2026-12-08 10:14:41.868049: 
+INFO: 2026-12-08 10:14:41.868080: 
+INFO: 2026-12-08 10:14:41.868095: Generated /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-12-08 10:14:41.868408: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -shared -Wl,-encryptable -undefined dynamic_lookup -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -target arm64-apple-darwin -mmacos-version-min=13 /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/include/dart_api_dl.c.o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.c.o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/input_stream_adapter.m.o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c.m.o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/observer.m.o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/ns_number.m.o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/protocol.m.o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/obj/src/objective_c_bindings_generated.m.o -o /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/objective_c.dylib
+
+INFO: 2026-12-08 10:14:41.963395: 
+INFO: 2026-12-08 10:14:41.963444: 
+INFO: 2026-12-08 10:14:41.963454: Generated /Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/.dart_tool/hooks_runner/shared/objective_c/build/7ad245dadc/objective_c.dylib
+
