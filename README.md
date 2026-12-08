@@ -4,52 +4,72 @@ A high-performance, pixel-perfect Flutter vendor portal application designed for
 
 ---
 
-## 🚀 Key Features
+## 📱 App UI Walkthrough & Architecture Flow
 
-- **Dashboard & Performance Overview**: Interactive rank score gauge, 2x2 metric overview tiles, and profile completeness checklist.
-- **Customer Enquiries & Leads**: Real-time filtering, search, status updates (`New`, `Contacted`, `Quote sent`, `Converted`), private notes, and quick call/WhatsApp actions.
-- **Open RFQs & Tenders**: Browse verified interior design projects and submit bids.
-- **Sent Quotations**: Create and manage project quotations with live currency formatting.
-- **Business Profile & Gallery**: Manage business listings, operating cities, service categories, and photo gallery.
-- **Client Reviews & Ratings**: Read client feedback and post vendor replies.
-- **Membership Upgrades**: Compare Free, Professional, and Premium partner tiers.
-- **120Hz High Refresh Rate Support**: Native Android OS window display mode locking (`preferredDisplayModeId`) combined with Flutter `BouncingScrollPhysics` for ultra-smooth 120 FPS scrolling.
+```
+┌─────────────────────────────────────────────────────────┐
+│  TII Vendors Portal Architecture & Navigation Flow      │
+└─────────────────────────────────────────────────────────┘
+          │
+          ├─► [ 1. Login / Register Screen ]
+          │     └─► Authentication & Onboarding
+          │
+          └─► [ 2. Main Shell (5-Tab Bottom Navigation) ]
+                ├─► ⌂ Home Dashboard (Rank score, metrics, charts, checklist)
+                ├─► ✉ Enquiries & Leads (Status filters, search, notes, call/WA)
+                ├─► ▤ Business Profile (Hero banner, avatar, gallery, reviews)
+                ├─► ◔ Insights (7D/30D/90D charts, traffic visitor sources)
+                └─► ≡ More (Membership plans, notifications, settings, logout)
+```
+
+---
+
+## 🎨 Design System & Color Palette
+
+- **Primary Teal**: `#0F7F69` / `#2AB391`
+- **Deep Teal**: `#0B3D34`
+- **Brass / Gold Accent**: `#B07A22` (Soft: `#F7ECD6`)
+- **Background**: Mint Grey `#F1F5F3` (Light) / Dark `#0D1715` (Dark)
+- **Card Surface**: Pure White `#FFFFFF` / Dark `#15231F`
+- **Typography**: Manrope / Rubik sans-serif
+
+---
+
+## 🧩 Modular Component Library (`lib/widgets/`)
+
+- **[StatCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/stat_card.dart)**: Metric overview card with icon, dynamic color, and overflow protection.
+- **[ActionButton](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/action_button.dart)**: Quick action grid button.
+- **[InquiryCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/inquiry_card.dart)**: Customer enquiry card with status badge and budget range.
+- **[QuotationCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/quotation_card.dart)**: Sent quotation card with currency formatting (`₹`).
+- **[TenderCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/tender_card.dart)**: Open RFQ and tender card with deadline and apply action.
+- **[StatusBadge](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/status_badge.dart)**: Color-coded status chip (`New`, `Contacted`, `Quote sent`, `Converted`, `Approved`).
+- **[WelcomeBanner](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/welcome_banner.dart)**: Vendor greeting banner with membership tier & city.
+- **[SectionHeader](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/section_header.dart)**: Header bar with title and action button.
+- **[AnimatedSection](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/animated_section.dart)**: Smooth entrance animation wrapper using `TweenAnimationBuilder`.
+
+---
+
+## 📸 App Screenshots
+
+![Dashboard Home Screen](assets/screenshots/dashboard.png)
+![Enquiries & Leads Screen](assets/screenshots/enquiries.png)
+![Business Profile Screen](assets/screenshots/profile.png)
+![Insights & Analytics Screen](assets/screenshots/insights.png)
+![Membership Plans Screen](assets/screenshots/plans.png)
+![Photo Gallery Screen](assets/screenshots/gallery.png)
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
 
-- **Framework**: Flutter (Dart)
+- **Framework**: Flutter (Dart 3.13+)
 - **State Management**: Provider (`ChangeNotifier`)
-- **UI Design System**: Material 3 with custom Teal (`#0F7F69`, `#2AB391`), Deep Teal (`#0B3D34`), and Brass/Gold (`#B07A22`) palette.
-- **Architecture**: Modular Component Library (`lib/widgets/`) separating individual reusable components ([StatCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/stat_card.dart), [InquiryCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/inquiry_card.dart), [QuotationCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/quotation_card.dart), [TenderCard](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/tender_card.dart), [ActionButton](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/action_button.dart), [StatusBadge](file:///Users/abdulahadmemon/Desktop/FlutterDev/FlutterProjects/VendorTask/lib/widgets/status_badge.dart)).
+- **High Refresh Rate**: Native Android `preferredDisplayModeId` in `MainActivity.kt` locking display to max hardware refresh rate (90Hz / 120Hz / 144Hz) combined with Flutter `BouncingScrollPhysics`.
+- **Testing**: Unit and widget tests verified (`flutter test` -> All tests passed!).
 
 ---
 
-## 📦 Project Structure
-
-```
-lib/
-├── core/
-│   └── theme.dart          # App theme and design tokens
-├── models/                 # Data models (Vendor, Inquiry, Quotation, Review, Gallery, RFQ)
-├── providers/              # State management (VendorProvider, AuthProvider)
-├── screens/
-│   ├── auth/               # Login and Register screens
-│   └── dashboard/          # Dashboard home, inquiries, quotations, rfqs, profile, reviews
-└── widgets/                # Reusable modular components
-```
-
----
-
-## 📱 Getting Started
-
-### Prerequisites
-- Flutter SDK (^3.13.7 or higher)
-- Android Studio / VS Code
-- Dart SDK
-
-### Installation & Running
+## 📦 Getting Started & Installation
 
 1. Clone the repository:
    ```bash
@@ -57,18 +77,18 @@ lib/
    cd tii-vendors-portal
    ```
 
-2. Install dependencies:
+2. Get dependencies:
    ```bash
    flutter pub get
    ```
 
-3. Run static analysis & tests:
+3. Run analysis and tests:
    ```bash
    flutter analyze
    flutter test
    ```
 
-4. Run the app on a connected device or emulator:
+4. Run the app:
    ```bash
    flutter run
    ```
@@ -77,4 +97,4 @@ lib/
 
 ## 🛡️ License
 
-This project is proprietary and built for Top Interiors India.
+Proprietary © Top Interiors India. All rights reserved.
