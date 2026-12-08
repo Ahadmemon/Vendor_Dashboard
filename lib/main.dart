@@ -30,7 +30,7 @@ class VendorTaskApp extends StatelessWidget {
         ChangeNotifierProvider(create: (_) => VendorProvider()),
       ],
       child: MaterialApp(
-        title: 'Top Interiors India - Vendor Portal',
+        title: 'Vendor Dashboard Mobile App',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.lightTheme,
         home: const LoginScreen(),
